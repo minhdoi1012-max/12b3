@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giao thông Vận tải - máy 23 lớp 12b3</title>
+    <!-- Tải Tailwind CSS cho thiết kế responsive hiện đại -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Thiết lập font chữ Inter làm mặc định */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6f8; /* Nền xám nhạt */
+        }
+        /* Style cho khối tin tức chính */
+        .news-card-hover:hover {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Khối Tiêu đề Chính (Header) -->
+    <header class="bg-red-700 text-white shadow-lg sticky top-0 z-10">
+        <div class="container mx-auto p-4 flex justify-between items-center flex-wrap">
+            <!-- Logo và tên Trang -->
+            <div class="flex flex-col">
+                <h1 class="text-3xl font-extrabold tracking-tight">
+                    TIN TỨC GIAO THÔNG
+                </h1>
+                <!-- Dòng chữ đặc biệt theo yêu cầu -->
+                <p class="text-sm font-light italic mt-1 bg-red-800 p-1 rounded">
+                    máy 23 lớp 12b3
+                </p>
+            </div>
+            
+            <!-- Thanh Điều hướng (Navigation) -->
+            <nav class="mt-3 md:mt-0">
+                <ul class="flex space-x-4">
+                    <li><a href="#" class="hover:text-yellow-300 transition duration-300 font-semibold">Trang Chủ</a></li>
+                    <li><a href="#" class="hover:text-yellow-300 transition duration-300">Tin Nóng</a></li>
+                    <li><a href="#" class="hover:text-yellow-300 transition duration-300">Quy Định</a></li>
+                    <li><a href="#" class="hover:text-yellow-300 transition duration-300">Liên Hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Nội dung Chính -->
+    <main class="container mx-auto p-4 sm:p-6 lg:p-8">
+        
+        <!-- Tin Nổi bật (Banner Article) -->
+        <section class="mb-8">
+            <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-red-300 transition duration-500 news-card-hover">
+                <div class="p-6 md:p-8">
+                    <span class="inline-block bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-3">NỔI BẬT</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900 leading-tight">
+                        TP.HCM Đẩy Mạnh Dự Án Metro Số 2, Giải Quyết Tình Trạng Kẹt Xe Cửa Ngõ
+                    </h2>
+                    <p class="text-gray-600 mb-6 text-lg">
+                        Sau nhiều năm trì hoãn, dự án Metro Bến Thành - Tham Lương đang bước vào giai đoạn quyết định với việc giải phóng mặt bằng được đẩy nhanh, hứa hẹn thay đổi bộ mặt giao thông đô thị.
+                    </p>
+                    <a href="#" class="text-red-700 hover:text-red-900 font-semibold transition duration-300 flex items-center">
+                        Đọc chi tiết
+                        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lưới Tin Tức (News Grid) -->
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- Khối Tin Tức 1 -->
+            <article class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 news-card-hover">
+                <!-- Sử dụng placeholder image -->
+                <img src="https://placehold.co/600x400/1e40af/ffffff?text=Cầu+Vượt" alt="Hình ảnh minh họa cho tin tức giao thông" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800 hover:text-red-700 cursor-pointer">
+                        Cập nhật tình hình thu phí tự động không dừng (ETC) toàn quốc
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">15/11/2025 | Tác giả: Minh Tuấn</p>
+                    <p class="text-gray-600 line-clamp-3">
+                        Hệ thống ETC đang được áp dụng rộng rãi, giúp giảm thiểu ùn tắc và minh bạch hóa quy trình thu phí. Tuy nhiên, vẫn còn một số thách thức cần giải quyết...
+                    </p>
+                </div>
+            </article>
+
+            <!-- Khối Tin Tức 2 -->
+            <article class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 news-card-hover">
+                 <img src="https://placehold.co/600x400/4c4c4c/ffffff?text=Cảnh+Báo+Kẹt+Xe" alt="Hình ảnh cảnh báo kẹt xe" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800 hover:text-red-700 cursor-pointer">
+                        Cảnh báo kẹt xe nghiêm trọng trên cao tốc Long Thành - Dầu Giây
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">18/11/2025 | Tác giả: Thanh Hà</p>
+                    <p class="text-gray-600 line-clamp-3">
+                        Do tai nạn giao thông và lượng phương tiện tăng đột biến, cao tốc đang bị ùn ứ kéo dài hàng km. Lực lượng chức năng đã có mặt để điều tiết giao thông...
+                    </p>
+                </div>
+            </article>
+
+            <!-- Khối Tin Tức 3 -->
+            <article class="bg-white rounded-xl shadow-lg overflow-hidden transition duration-300 news-card-hover">
+                 <img src="https://placehold.co/600x400/059669/ffffff?text=Tàu+Thủy" alt="Hình ảnh tàu thuyền trên biển" class="w-full h-48 object-cover">
+                <div class="p-5">
+                    <h3 class="text-xl font-bold mb-2 text-gray-800 hover:text-red-700 cursor-pointer">
+                        Phát triển vận tải đường thủy nội địa, giảm áp lực cho đường bộ
+                    </h3>
+                    <p class="text-sm text-gray-500 mb-3">14/11/2025 | Tác giả: Xuân Mai</p>
+                    <p class="text-gray-600 line-clamp-3">
+                        Chính phủ đang có nhiều chính sách ưu đãi nhằm khai thác tối đa tiềm năng vận tải trên các tuyến sông ngòi và bờ biển...
+                    </p>
+                </div>
+            </article>
+
+            <!-- Thêm Tin Tức 4 (Cột phụ) -->
+            <article class="md:col-span-3 bg-white rounded-xl shadow-lg mt-6 p-5">
+                <h3 class="text-2xl font-bold mb-4 border-b-2 pb-2 text-gray-800">Tin tức khác</h3>
+                <ul class="space-y-4">
+                    <li class="border-b pb-4 last:border-b-0 last:pb-0">
+                        <a href="#" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-200">
+                            Quy định mới về xử phạt nồng độ cồn áp dụng từ tháng 12
+                        </a>
+                        <p class="text-sm text-gray-500 mt-1">17/11/2025 | Lĩnh vực: Pháp luật Giao thông</p>
+                    </li>
+                    <li class="border-b pb-4 last:border-b-0 last:pb-0">
+                        <a href="#" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-200">
+                            Đề xuất mở rộng sân bay Tân Sơn Nhất, hướng tới 50 triệu khách/năm
+                        </a>
+                        <p class="text-sm text-gray-500 mt-1">16/11/2025 | Lĩnh vực: Hàng không</p>
+                    </li>
+                    <li class="border-b pb-4 last:border-b-0 last:pb-0">
+                        <a href="#" class="text-lg font-medium text-gray-700 hover:text-red-600 transition duration-200">
+                            Ra mắt ứng dụng tra cứu lộ trình xe buýt thông minh tại Đà Nẵng
+                        </a>
+                        <p class="text-sm text-gray-500 mt-1">13/11/2025 | Lĩnh vực: Giao thông công cộng</p>
+                    </li>
+                </ul>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Khối Chân trang (Footer) -->
+    <footer class="bg-gray-800 text-white mt-12 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <p class="text-xl font-bold text-red-400">Giao Thông Vận Tải</p>
+                <p class="text-sm mt-1">Website cung cấp tin tức về giao thông, vận tải và luật giao thông Việt Nam.</p>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-4 mt-4">
+                <p class="text-sm">&copy; 2025 Bản quyền thuộc về Nhóm Phát Triển. | Website mẫu.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
